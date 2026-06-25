@@ -1,0 +1,9 @@
+{
+  "name": "coach",
+  "description": "Coach for daily-driving Claude Code: primers, config audits, and a non-blocking prompt linter that suggests better tools (skills, loops, workflows, subagents).",
+  "version": "0.1.0",
+  "author": {
+    "name": "Howard Gil"
+  },
+  "homepage": "https://github.com/howardgil/claude-code-coach"
+}

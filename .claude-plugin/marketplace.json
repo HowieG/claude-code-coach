@@ -1,0 +1,17 @@
+{
+  "name": "claude-code-coach",
+  "description": "A live coach that teaches your team to get more out of Claude Code — primers, config audits, and in-flight prompt suggestions.",
+  "owner": {
+    "name": "Howard Gil"
+  },
+  "plugins": [
+    {
+      "name": "coach",
+      "description": "Coaches you through tasks, auto-mode, hooks, skills, loops, workflows, and remote/scheduled agents. Audits your config and lints your prompts in real time.",
+      "source": "./plugins/coach",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": ["onboarding", "coaching", "hooks", "skills"]
+    }
+  ]
+}
